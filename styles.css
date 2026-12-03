@@ -1,0 +1,200 @@
+/* North Star Bakery - Touchstone 3 Visual Design & Responsive Layout */
+/* Color Palette: Cream (#FFF8F0), Brown (#6B3E26), Peach (#D88C5A), Charcoal (#2F2A26) */
+/* Fonts: Georgia (headings) + system-ui (body) */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #FFF8F0;
+  color: #2F2A26;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #6B3E26;
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+img, video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+header {
+  background-color: #6B3E26;
+  color: #FFF8F0;
+  padding: 1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+header .brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+header .brand-name {
+  font-family: Georgia, serif;
+  font-size: 1.35rem;
+  font-weight: bold;
+  margin: 0;
+  color: #FFF8F0;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+nav a {
+  color: #FFF8F0;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.4rem 0.75rem;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+nav a:hover,
+nav a:focus {
+  background-color: #D88C5A;
+  color: #2F2A26;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+section {
+  background-color: #FFFFFF;
+  border: 1px solid #EBDCCB;
+  border-left: 5px solid #D88C5A;
+  border-radius: 8px;
+  padding: 1.25rem;
+}
+
+figure {
+  margin: 1rem 0 0;
+}
+
+figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  font-style: italic;
+  color: #6B3E26;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+fieldset {
+  border: 1px solid #D88C5A;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+legend {
+  font-family: Georgia, serif;
+  font-weight: bold;
+  color: #6B3E26;
+  padding: 0 0.5rem;
+}
+
+label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #CBB8A6;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 1rem;
+  color: #2F2A26;
+  background-color: #FFFDF9;
+}
+
+button[type="submit"] {
+  background-color: #6B3E26;
+  color: #FFF8F0;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 6px;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+button[type="submit"]:hover {
+  background-color: #D88C5A;
+  color: #2F2A26;
+}
+
+footer {
+  background-color: #2F2A26;
+  color: #FFF8F0;
+  text-align: center;
+  padding: 1.25rem;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+}
+
+footer p {
+  margin: 0.25rem 0;
+}
+
+@media (min-width: 768px) {
+  header {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+  }
+
+  main {
+    padding: 2rem;
+    gap: 2rem;
+  }
+
+  h1 {
+    font-size: 2.4rem;
+  }
+}
