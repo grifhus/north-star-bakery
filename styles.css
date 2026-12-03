@@ -98,7 +98,7 @@ main {
 section {
   background-color: #FFFFFF;
   border: 1px solid #EBDCCB;
-  border-left: 5px solid #D88C5A;
+  box-shadow: 0 2px 8px rgba(47, 42, 38, 0.06);
   border-radius: 8px;
   padding: 1.25rem;
 }
