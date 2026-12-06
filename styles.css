@@ -198,3 +198,123 @@ footer p {
     font-size: 2.4rem;
   }
 }
+
+/* Touchstone 4: Interactive Menu, Tray, Validation & Storage */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.filter-btn {
+  padding: 0.5rem 1rem;
+  border: 1px solid #8b5a2b;
+  background: #fffaf3;
+  color: #5a381e;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background: #8b5a2b;
+  color: #ffffff;
+}
+
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.catalog-card {
+  border: 1px solid #e2d3c1;
+  border-radius: 6px;
+  padding: 1rem;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.catalog-price {
+  font-weight: 700;
+  color: #8b5a2b;
+  margin: 0.25rem 0;
+}
+
+.add-tray-btn,
+.tray-link-btn,
+.clear-btn {
+  margin-top: 0.75rem;
+  padding: 0.5rem 0.9rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.add-tray-btn,
+.tray-link-btn {
+  background: #8b5a2b;
+  color: #ffffff;
+}
+
+.clear-btn {
+  background: #e2d3c1;
+  color: #3a2414;
+}
+
+.tray-box {
+  background: #fffaf3;
+  border: 1px solid #d6bfa6;
+  border-radius: 6px;
+  padding: 1rem;
+}
+
+.tray-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.error-msg {
+  display: block;
+  color: #b42318;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+  margin-bottom: 0.5rem;
+  min-height: 1.1em;
+}
+
+.input-invalid {
+  border: 2px solid #b42318 !important;
+}
+
+.storage-notice {
+  background: #eef6ee;
+  border: 1px solid #8fc18f;
+  color: #1f4e1f;
+  padding: 0.75rem 1rem;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.form-status {
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+.form-status.error {
+  color: #b42318;
+}
+
+.form-status.success {
+  color: #1f4e1f;
+}

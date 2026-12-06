@@ -25,6 +25,21 @@
       <h1>Our Freshly Baked Products</h1>
       <p>All items are crafted in small batches. Pre-orders are welcome through our contact page.</p>
 
+      <section aria-label="Interactive Product Filter and Pre-Order Builder">
+        <h2>Interactive Menu &amp; Pre-Order Builder</h2>
+        <div class="filter-bar" role="group" aria-label="Filter products by category">
+          <button type="button" class="filter-btn" data-category="all">All</button>
+          <button type="button" class="filter-btn" data-category="breads">Breads</button>
+          <button type="button" class="filter-btn" data-category="pastries">Pastries</button>
+          <button type="button" class="filter-btn" data-category="cakes">Cakes</button>
+        </div>
+        <div id="catalog-grid" class="catalog-grid"></div>
+        <aside class="tray-box" aria-live="polite">
+          <h3>Your Pre-Order List</h3>
+          <div id="tray-summary"></div>
+        </aside>
+      </section>
+
       <section>
         <h2>Artisan Breads</h2>
         <img src="Bakery_c/bakery-bread_c.png" alt="Assortment of crusty artisan sourdough and rye loaves on a wooden rack" />
@@ -49,5 +64,6 @@
       <p>&copy; 2026 North Star Bakery. 412 Oak Street, Neighborhood District.</p>
       <p>Open Tuesday–Sunday, 7:00 AM – 6:00 PM.</p>
     </footer>
+    <script src="script.js"></script>
   </body>
 </html>

@@ -27,14 +27,17 @@
 
       <section>
         <h2>Pre-Order or Send an Inquiry</h2>
-        <form action="#" method="post">
+        <div id="storage-notice" class="storage-notice" hidden></div>
+        <form id="order-form" action="#" method="post" novalidate>
           <fieldset>
             <legend>Customer Information</legend>
             <label for="name">Full Name:</label>
             <input type="text" id="name" name="name" required />
+            <span class="error-msg" id="name-error" aria-live="polite"></span>
 
             <label for="email">Email Address:</label>
             <input type="email" id="email" name="email" required />
+            <span class="error-msg" id="email-error" aria-live="polite"></span>
           </fieldset>
 
           <fieldset>
@@ -45,18 +48,22 @@
               <option value="pre-order">Pre-Order</option>
               <option value="question">General Question</option>
             </select>
+            <span class="error-msg" id="request-type-error" aria-live="polite"></span>
 
             <label for="pickup-date">Preferred Pickup Date:</label>
             <input type="date" id="pickup-date" name="pickupDate" required />
+            <span class="error-msg" id="pickup-date-error" aria-live="polite"></span>
 
             <label for="items">Item Details:</label>
             <textarea id="items" name="items" rows="4" required></textarea>
+            <span class="error-msg" id="items-error" aria-live="polite"></span>
 
             <label for="allergies">Allergy Notes (if applicable):</label>
             <input type="text" id="allergies" name="allergies" placeholder="e.g., nut-free, dairy-free" />
           </fieldset>
 
           <button type="submit">Submit Request</button>
+          <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
         </form>
       </section>
     </main>
@@ -64,5 +71,6 @@
       <p>&copy; 2026 North Star Bakery. 412 Oak Street, Neighborhood District.</p>
       <p>Open Tuesday–Sunday, 7:00 AM – 6:00 PM.</p>
     </footer>
+    <script src="script.js"></script>
   </body>
 </html>
